@@ -1,0 +1,139 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the output of: console.log(typeof NaN)?",
+      "option1": "number",
+      "option2": "NaN",
+      "option3": "undefined",
+      "option4": "object",
+      "answer": "number"
+    },
+    {
+      "id": 2,
+      "question": "Which keyword is used to declare a constant variable in JavaScript?",
+      "option1": "var",
+      "option2": "let",
+      "option3": "const",
+      "option4": "static",
+      "answer": "const"
+    },
+    {
+      "id": 3,
+      "question": "What is the correct way to write a comment in JavaScript?",
+      "option1": "// This is a comment",
+      "option2": "# This is a comment",
+      "option3": "<!-- This is a comment -->",
+      "option4": "/* This is a comment */",
+      "answer": "// This is a comment"
+    },
+    {
+      "id": 4,
+      "question": "Which method converts a JSON string into a JavaScript object?",
+      "option1": "JSON.parse()",
+      "option2": "JSON.stringify()",
+      "option3": "parse.JSON()",
+      "option4": "toObject()",
+      "answer": "JSON.parse()"
+    },
+    {
+      "id": 5,
+      "question": "What will '2' + 2 output in JavaScript?",
+      "option1": "4",
+      "option2": "22",
+      "option3": "NaN",
+      "option4": "undefined",
+      "answer": "22"
+    },
+    {
+      "id": 6,
+      "question": "Which of the following is NOT a JavaScript data type?",
+      "option1": "String",
+      "option2": "Number",
+      "option3": "Boolean",
+      "option4": "Character",
+      "answer": "Character"
+    },
+    {
+      "id": 7,
+      "question": "What will console.log(0 == false) output?",
+      "option1": "true",
+      "option2": "false",
+      "option3": "undefined",
+      "option4": "error",
+      "answer": "true"
+    },
+    {
+      "id": 8,
+      "question": "Which operator is used to assign a value to a variable?",
+      "option1": "=",
+      "option2": "==",
+      "option3": "===",
+      "option4": ":=",
+      "answer": "="
+    },
+    {
+      "id": 9,
+      "question": "How do you write an arrow function in JavaScript?",
+      "option1": "function => {}",
+      "option2": "() => {}",
+      "option3": "=> function() {}",
+      "option4": "(=>) {}",
+      "answer": "() => {}"
+    },
+    {
+      "id": 10,
+      "question": "Which method is used to remove the last element from an array?",
+      "option1": "shift()",
+      "option2": "pop()",
+      "option3": "remove()",
+      "option4": "splice()",
+      "answer": "pop()"
+    },
+    {
+      "id": 11,
+      "question": "What is the result of typeof null?",
+      "option1": "null",
+      "option2": "object",
+      "option3": "undefined",
+      "option4": "number",
+      "answer": "object"
+    },
+    {
+      "id": 12,
+      "question": "Which keyword refers to the current object in JavaScript?",
+      "option1": "that",
+      "option2": "self",
+      "option3": "this",
+      "option4": "object",
+      "answer": "this"
+    },
+    {
+      "id": 13,
+      "question": "What does '===' mean in JavaScript?",
+      "option1": "Compares value only",
+      "option2": "Compares value and type",
+      "option3": "Assigns value",
+      "option4": "Checks reference",
+      "answer": "Compares value and type"
+    },
+    {
+      "id": 14,
+      "question": "How can you convert a string to a number in JavaScript?",
+      "option1": "Number('10')",
+      "option2": "parseInt('10')",
+      "option3": "+'10'",
+      "option4": "All of the above",
+      "answer": "All of the above"
+    },
+    {
+      "id": 15,
+      "question": "Which method adds a new element to the end of an array?",
+      "option1": "push()",
+      "option2": "pop()",
+      "option3": "shift()",
+      "option4": "unshift()",
+      "answer": "push()"
+    }
+  ]
+}
